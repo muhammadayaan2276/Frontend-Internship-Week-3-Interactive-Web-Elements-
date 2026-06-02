@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brew & Bean | The Art of Coffee</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts: Elegant & Clean -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <nav class="container">
+            <div class="logo">Brew<span>&</span>Bean</div>
+            <input type="checkbox" id="nav-toggle" class="nav-toggle">
+            <label for="nav-toggle" class="nav-toggle-label">
+                <span></span>
+            </label>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#features">Specialties</a></li>
+                <li><a href="#about">Our Story</a></li>
+                <li class="fav-container">Favorites: <span id="fav-count">0</span></li>
+                <li><button id="theme-toggle" class="theme-toggle" aria-label="Toggle dark mode">🌙</button></li>
+                <li><a href="#contact" class="nav-btn" id="reserve-btn">Reserve a Table</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-overlay"></div>
+            <div class="hero-content container">
+                <span class="hero-subtitle">ESTABLISHED 2020</span>
+                <h1>Crafted with Passion,<br>Poured with Love.</h1>
+                <p>Experience the finest artisan coffee in the heart of the city.</p>
+                <div class="hero-btns">
+                    <a href="#features" class="btn btn-primary">View Menu</a>
+                    <a href="#about" class="btn btn-secondary">Our Story</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="features" class="features-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="subtitle">EXPERIENCE</span>
+                    <h2>Our Signature Brews</h2>
+                    <div class="divider"></div>
+                    <div class="filter-btns">
+                        <button class="filter-btn active" data-filter="all">All</button>
+                        <button class="filter-btn" data-filter="coffee">Coffee</button>
+                        <button class="filter-btn" data-filter="pastries">Pastries</button>
+                    </div>
+                </div>
+                
+                <div class="features-grid">
+                    <div class="feature-card" data-category="coffee">
+                        <div class="card-img">
+                            <img src="https://images.unsplash.com/photo-1559056199-641a0ac8b55e?auto=format&fit=crop&w=600&q=80" alt="Coffee Bean Roasting">
+                            <button class="like-btn" aria-label="Like this item">&hearts;</button>
+                        </div>
+                        <div class="card-content">
+                            <h3>Artisan Roasts</h3>
+                            <p>Small-batch beans roasted to highlight unique flavor profiles from around the globe.</p>
+                        </div>
+                    </div>
+
+                    <div class="feature-card" data-category="coffee">
+                        <div class="card-img">
+                            <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=600&q=80" alt="Expert Barista Pouring">
+                            <button class="like-btn" aria-label="Like this item">&hearts;</button>
+                        </div>
+                        <div class="card-content">
+                            <h3>Expert Hands</h3>
+                            <p>Our baristas are craftspeople dedicated to the perfect extraction and silky milk texture.</p>
+                        </div>
+                    </div>
+
+                    <div class="feature-card" data-category="pastries">
+                        <div class="card-img">
+                            <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=600&q=80" alt="Freshly Baked Pastries">
+                            <button class="like-btn" aria-label="Like this item">&hearts;</button>
+                        </div>
+                        <div class="card-content">
+                            <h3>Freshly Baked</h3>
+                            <p>Hand-crafted pastries made every morning with organic, locally sourced ingredients.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="about-section">
+            <div class="container about-grid">
+                <div class="about-image">
+                    <div class="image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=800&q=80" alt="Coffee Shop Interior">
+                        <div class="image-accent"></div>
+                    </div>
+                </div>
+                <div class="about-text">
+                    <span class="subtitle">THE HERITAGE</span>
+                    <h2>Beyond Just a Cup</h2>
+                    <p>At Brew & Bean, we believe that coffee is a ritual. It's that quiet moment before the day begins, and the vibrant conversation that lasts into the afternoon.</p>
+                    <p>Every bean in our shop is ethically sourced, ensuring that our passion for coffee supports the farmers who make it possible.</p>
+                    <a href="#" class="text-link">Learn more about our sourcing &rarr;</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="logo">Brew<span>&</span>Bean</div>
+                    <p>Savor the moment, one sip at a time.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Explore</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#features">Menu</a></li>
+                        <li><a href="#about">Story</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Visit Us</h4>
+                    <p>123 Coffee Lane<br>Espresso District, NY 10001</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Brew & Bean Coffee Co. Crafted for Excellence.</p>
+            </div>
+        </div>
+    </footer>
+    <!-- Reservation Modal -->
+    <div id="reservation-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div id="modal-form-container">
+                <h2>Table Reservation</h2>
+                <p>Book your cozy spot at Brew & Bean.</p>
+                <form id="reservation-form">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" required placeholder="Your Name">
+                    </div>
+                    <div class="form-group">
+                        <label for="date">Date</label>
+                        <input type="date" id="date" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="guests">Guests</label>
+                        <select id="guests">
+                            <option value="1">1 Person</option>
+                            <option value="2">2 People</option>
+                            <option value="3">3 People</option>
+                            <option value="4">4+ People</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Confirm Booking</button>
+                </form>
+            </div>
+            <div id="modal-success-message" style="display: none;">
+                <h2>Reservation Confirmed!</h2>
+                <p>We've saved a spot for you. See you soon!</p>
+                <button class="btn btn-secondary close-modal-btn">Close</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scroll to Top Button -->
+    <button id="scroll-top" class="scroll-top-btn" aria-label="Scroll to top">&uarr;</button>
+
+    <script src="script.js"></script>
+</body>
+</html>
+ src="script.js"></script>
+</body>
+</html>
